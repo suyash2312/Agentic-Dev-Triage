@@ -3,8 +3,7 @@ import numpy as np
 
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
-# (source_type, query, expected) -- expected is just a label for your own reading,
-# not used in the logic. "match" = should find a real KB entry, "none" = should not.
+
 test_queries = [
     # PR_COMMENT — Security
     ("pr_comment", "API key is written directly in the source file", "match"),
